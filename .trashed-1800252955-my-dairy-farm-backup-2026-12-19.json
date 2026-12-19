@@ -1,0 +1,26 @@
+{
+  "animals": [],
+  "milk": [],
+  "customers": [],
+  "sales": [],
+  "expenses": [],
+  "inventory": [],
+  "health": [],
+  "audit": [],
+  "trash": [],
+  "customerPayments": [],
+  "expensePayments": [],
+  "settings": {},
+  "meta": {
+    "updatedAt": "2026-12-19T05:57:41.540Z",
+    "schemaVersion": 5
+  },
+  "proTools": {
+    "staff": [],
+    "batches": [],
+    "suppliers": [],
+    "tasks": [],
+    "movements": []
+  },
+  "expenseAdvances": []
+}
